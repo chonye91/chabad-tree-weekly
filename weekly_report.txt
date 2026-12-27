@@ -1,0 +1,61 @@
+WEEKLY RUN 2026-12-27
+COL: 0 new announcements
+chabad.info: 0 new notices
+collive: 18 new items
+anash: 0 new items
+crownheights: 1343 new items
+Chabadpedia: 69 pages changed since 2026-12-27T13:30:44Z, 66 read
+FETCH DONE
+COL file: 19753 → 19753 announcements
+English file: 32221 → 32226 announcements
+STEP 1/6 reading Chabadpedia pages…
+DATAFIX dropped 11 man-man spouse links that repeat an in-law link 
+STEP 2/6 announcement layer…
+  NEW PEOPLE 18130
+  EDGES {"sp":3695,"par":8417,"pil":2597,"confirm":2766,"conflict":10,"loop":2,"labelled":503,"selfConflict":4,"fatherClash":55}
+  SAME EVENT ON TWO ANNOUNCEMENTS: {"pairs":3334,"bySite":{"ci+col":1200,"col+old":1898,"col+col":194,"ci+old":11,"old+old":20,"ci+ci":11},"adopt":66,"clash":2,"settled":85,"unsure":282,"close3":89,"byUser":6,"conflictingBride":3}
+  NAMES OUT OF THE PLACE LIST: 3 · דבורה לאה, חיה מושקא, שניאור זלמן
+  SAME EVENT: new people joined 1645
+  CONFLICTS DECIDED BY USER: 9
+  WIVES ONE WOMAN MANY SPELLINGS: 848 merged, 29 non-names dropped · מנדי בורגן: אסתי / אסתר | עזריאל מפעי: ירקונה / ירקונה איילה | יעקב זכריה ניימארק: רחל / רחלי |
+  GRANDFATHER → FATHER אברהם אנגלרד (גיס אלתר ליברמן) → חיים מאיר אנגלרד → אברהם אנגלרד
+  PAGE TEXT RELATIVES: {"lines":17659,"people":6590,"edges":6832,"linkedFather":7,"skipNamesake":2374,"skipName":1995,"have":1053,"linkedHusband":941,"otherFil":9,"otherFilEx":["אברהם מאיר רבינוביץ → לוי יצח
+  AGE CLASH (kept apart): 3 · רפאל דוד סוויד 1986–2010 / 1912–1977 | רפאל דוד סוויד 1986–2010 / 1911–1976 | רפאל דוד סוויד 1986–2010 / 1911–1976
+  REJECTED BY USER: 3 marriages
+  CONFIRMED BY USER: 0
+  COLLIVE: 41 couples, 75 new people · געטשע רובשקין ∞ חנה פעלליג | יענקל'ה רסקין ∞ חיה מושקא כצמן | צבי הירש שפוץ ∞ ליבא שבע פאלטער | זלמן קארף ∞ 
+  NICKNAMES first: learned 0 · dropped (gender) 2 · undecided 0 · one family only 11
+  SAME PERSON TWICE before wife rules (merged): 449 [rounds 435+14] · שמואל אלכסנדר סענדר ווילשאנסקי → שמואל אלכסנדר סנדר וילשאנסקי | לוי קטן → לוי יצחק קטן | 
+  FIL → WIFE'S FATHER: 225 · חיים לוי יצחק גינזבורג → דבורה גינזבורג (∞ לוי יצחק נחשון) | יעקב לרנר → בתיה לרנר (∞ אהרן מושקוביץ (אריאל)) | מש
+  WIFE FROM FATHER-IN-LAW: 2218 wives, 5114 children linked to her · one father-in-law in two spellings: 6 · אליעזר ניסילעוויטש ∞ בת שלום מענדל קלמנסון | שלום ברוכשטט ∞ בת שלו
+  WIFE FROM ANNOUNCEMENTS: 2284 wives, 5532 children linked to her, 318 left out (different names: a second marriage?), 33 with a two-word family name · מנחם מענדל צדוק ∞ מלכה צדוק | מנדי בורגן ∞ �
+  NICKNAMES second: learned 1 · dropped (gender) 2 · undecided 1 · one family only 43
+  SAME PERSON TWICE after wife rules (merged): 393 [rounds 277+91+22+3] · חיה קטן → חיה-מושקא קטן | נתנאל מישולובין → יעקב נתנאל מישולבין | מינדי גרליצקי (אשת מא�
+  NICK LEARNED: שוקי→יהושע (2) e.g. יהושע קורנט = שוקי קורנט, יהושע גור = שוקי גור
+  NICK DROPPED: ליבי→לייב (ליבי: 16 women, לייב: men) | ליבא→לייב (ליבא: 32 women, לייב: men)
+  NICK UNDECIDED: list says דובי→בער; דובי→דוב (2; also זלמן 1) e.g. דוב גרינברג = דובי גרינברג, דב קוק (לוד) = דובי קוק
+  NICK ONE FAMILY: פייגי→מנוחה (1) e.g. מנוחה סוקניק = פייגי סוקניק | מ"מ→מנחם (1) e.g. מנחם ויינטראוב = מ"מ ויינטרוב | מענדי→שניאור זלמן (1) e.g. ש�
+  places: 3838 Chabadpedia articles
+STEP 3/6 checks…
+  cycles: 0 conflicts: 0 
+  duplicate spouses 28 · duplicate fathers 3 · two fathers-in-law 62
+  your cases: 18 of 18 linked
+STEP 4/6 laying out the maps…
+  map 1/6
+  map 2/6
+  map 3/6 (full map done)
+  map 4/6
+  map 5/6
+  map 6/6 (living-only map done)
+STEP 5/6 tests…
+  chain: OK 11
+  descendants: units 1
+  focus:  family גרונר · visible 213 · overlaps 0 · errs END
+STEP 6/6 ready to update the tree
+PIPELINE DONE
+PEOPLE (announcement layer): 21873 → 21864
+CHECK cycles: cycles: 0  conflicts: 0
+CHECK duplicate spouses 28 · duplicate fathers 3
+CHECK your cases: 18 of 18
+VERDICT: NOT OK — fewer people 21873→21864;
+WEEKLY BUILD DONE
